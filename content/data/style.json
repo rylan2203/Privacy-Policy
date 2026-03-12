@@ -1,16 +1,16 @@
 {
     "type": "ThemeStyle",
     "light": "#ffffff",
-    "onLight": "#050806",
+    "onLight": "#000000",
     "dark": "#000000",
-    "onDark": "#FBFFF2",
-    "primary": "#0804F6",
-    "onPrimary": "#FBFFF2",
-    "secondary": "#FE491F",
-    "onSecondary": "#050806",
-    "complementary": "#565862",
-    "onComplementary": "#FBFFF2",
-    "fontBody": "\"DM Mono\", monospace",
-    "headingWeight": "400",
-    "headingCase": "uppercase"
+    "onDark": "#ffffff",
+    "primary": "#000000",
+    "onPrimary": "#ffffff",
+    "secondary": "#333333",
+    "onSecondary": "#ffffff",
+    "complementary": "#666666",
+    "onComplementary": "#ffffff",
+    "fontBody": "system-ui, -apple-system, sans-serif",
+    "headingWeight": "700",
+    "headingCase": "none"
 }
